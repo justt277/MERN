@@ -1,3 +1,4 @@
+//this is file for creating schema of our mongodb database
 import mongoose from "mongoose";
 
 
